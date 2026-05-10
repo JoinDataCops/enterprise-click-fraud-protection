@@ -1,320 +1,202 @@
-# Mid-market click fraud protection 2026 (the honest CHEQ alternative read)
+# Enterprise click fraud protection in 2026: an honest comparison
 
-Let's set the table. CHEQ is the enterprise click-fraud and bot-management platform most large agencies and Fortune 500 marketing teams land on. Median annual contract: $28,000 per Vendr's transaction data. Range $7,800 to $180,000. Real product. Strong detection across paid media, API security, and scraping. Used by serious operators.
+Let's be real. The enterprise click-fraud category in 2026 is mid-collapse. The IP-block tooling that worked in 2019 (ClickCease, Fraud Blocker) is structurally broken because AI-agent traffic grew roughly 7,851% year over year and now uses legitimate browsers with valid fingerprints. The leaders (CHEQ post-Deduce, Lunio, TrafficGuard) are racing to bolt on identity, affiliate detection, and AI modules. Pricing-as-percentage-of-spend punishes the very enterprise teams who scaled their budgets, and the five-figure custom contracts at the top end refuse to publish anything.
 
-It is also priced for serious operators. The smallest viable contract is around $7,800/yr. The typical mid-market deal is $20K to $40K/yr. The enterprise deal is $50K to $180K/yr. ClickCease (CHEQ Essentials) is the SMB-tier swap, but it's basically Fraud Blocker territory at $99 to $199/mo and does not get you the full platform.
+Fraudlogix puts global invalid traffic at 20.64% in early 2026. About $37B of US ad spend is at risk. Lunio's 2026 affiliate-fraud number sits at $2.8B. The threat is real and the category is two product cycles behind it.
 
-The painful gap is mid-market. Customers spending $50K to $300K/mo on paid media. Burning 7 to 12% of that to invalid traffic. Looking for full-pipeline fraud protection (clicks, signups, analytics, CAPI). Cannot stomach a $28K/yr contract. Outgrew Fraud Blocker.
-
-I tested every named click-fraud and bot-management tool that fits this gap over the last 5 weeks. Real Google Ads accounts. Real Meta accounts. Real bot signal validation. Below is the brutally honest read. With CHEQ, ClickCease, Lunio, TrafficGuard, Anura, HUMAN Security, ClickFortify, and DataCops in the mix.
+This is the buyer-side read. Honest 4-line dossier per tool. /10 score. Decision tool at the end. The piece argues something most listicles refuse to: click fraud is a symptom of a broken first-party data layer. Solve the layer and fraud, attribution, and consent fix together.
 
 ---
 
 ## Quick stuff people keep asking
 
-**What is the best CHEQ alternative for mid-market?** Depends on what you're trying to swap out. If you want the same enterprise platform shape at a lower price, Lunio is the closest peer. If you want a different shape (full-funnel trust infrastructure plus fraud), DataCops covers more ground at less cost. If you just want click-blocking and don't need API security or scraping, ClickCease or Fraud Blocker work.
+**What is enterprise click fraud protection?** Software that detects and blocks invalid traffic on paid ad campaigns (Google Ads, Meta, Bing) before it burns budget. Enterprise tier means $1M+ ad spend, real-time blocking, audit logs, dedicated support, and ideally an architecture that respects consent and feeds clean signal back into the ad platform.
 
-**How much does CHEQ cost?** Vendr's 2026 transaction data: median $28K/yr, range $7,800 to $180,000. Quote-only. Sales-led.
+**How much does enterprise click fraud protection cost?** CHEQ contracts run roughly $28K to mid-six figures. TrafficGuard charges around 2% of ad spend, which means scaled spenders pay more for the same protection. Lunio quotes per ad-spend bracket. ClickCease starts low four figures monthly but isn't an enterprise tool past $200K monthly spend.
 
-**Is ClickCease the same as CHEQ?** ClickCease was acquired by CHEQ and renamed CHEQ Essentials. It's the SMB tier of the CHEQ platform. Pricing $99 to $199/mo. Not the same as the full CHEQ enterprise platform.
+**What is the best click fraud protection software for enterprises?** Depends on your spend mix. Lunio for affiliate-heavy. CHEQ for cross-channel coverage with the Deduce identity layer. TrafficGuard if you want EU-friendly procurement. DataCops if you want fraud signal that also cleans CAPI payloads to Meta and Google.
 
-**What is the best click fraud protection for mid-market?** The mid-market band ($20K to $80K/mo media spend) is the gap. CHEQ is over-priced, Fraud Blocker is too shallow. Lunio is the closest enterprise-shape peer at lower pricing. DataCops covers the full pipeline at SMB pricing tiers (under $300/mo).
+**How does click fraud detection work?** Three layers. One, IP and device signals (legacy). Two, behavioral fingerprinting (session patterns, mouse movement, viewport). Three, identity graphs that link clicks to known humans or known bots across sessions. Layer three is what 2026 actually requires. AI agents bypass layer one.
 
-**Can mid-market companies afford enterprise click fraud tools?** Genuinely no. CHEQ at $28K/yr median is hard to justify under ~$150K/mo in media spend. HUMAN Security is six-figure ACV. The mid-market either churns up to enterprise pricing or down to incomplete SMB tools. Trust-infrastructure platforms (DataCops, parts of TrafficGuard) are filling the gap.
+**Can click fraud protection block bots in real time?** Yes for the layer one and two signals. Layer three is harder, identity graphs need network effect. The truthful answer is "sub-second on the obvious stuff, near-real-time on the harder cases."
 
-**What features should mid-market click fraud tools have?** Multi-channel coverage (Google, Meta, TikTok, Microsoft). IP and device fingerprinting (not just IP block lists). Real-time blocking. Per-session confidence scores (not binary block decisions). Integration with CAPI to clean ad-platform signal. False-positive rate under 0.5%. Public pricing.
+**Does Google Ads protect against click fraud automatically?** Google's invalid-click filtering catches the easy stuff and refunds it. The Fraudlogix and Lunio numbers say a lot of fraud still gets through. Google's own incentive is the click revenue, so the bar for what counts as "invalid" is conservative.
 
----
-
-## The current ad-fraud landscape
-
-Before we get to the tools, real numbers.
-
-Fraudlogix's 2026 Ad Fraud Statistics report, analyzing 105.7B impressions in 2025, found a 20.64% global IVT rate. TrafficGuard's 2026 stats put global ad-fraud losses at $114B in 2026, projected $172B by 2028.
-
-Lunio's 2026 IVT report (analyzing 2.7B paid clicks): 8.5% global average, with industry breakouts of finance, home services, legal, and real estate hitting 42% IVT.
-
-ClickFortify's 2026 Google Ads channel breakdown: Display 12.02%, Shopping 8.46%, Demand Gen 8.45%, Performance Max 7.88%, Video Partners 20.62%. Affiliate fraud cost the US $2.8B in 2025 with 24% of affiliate traffic invalid.
-
-Sophistication is up. Standard fraud detection methods catch under 40% of sophisticated bot traffic in 2025 to 2026 per ClickFortify. Agentic AI bots simulate mouse movement, dwell time, and full conversion paths.
-
-If you're at $50K/mo media spend with a 7% IVT rate, you're burning $3,500/mo on bots. $42K/yr. That number is the cost-justification floor for any fraud-protection investment. CHEQ at $28K/yr is borderline. DataCops at $588/yr is an obvious yes.
+**How do enterprises measure click fraud savings?** Three lines. One, refunded clicks credited by the ad platform. Two, blocked clicks before billing (your tool's report). Three, downstream conversion lift after Lookalike audiences clean up. Line three is the one that matters and the one most tools won't report on because it requires post-CAPI visibility they don't have.
 
 ---
 
-## Tier 1: True peers to CHEQ at lower pricing
+## The legacy IP-block tier (where the threat model died)
 
-If you want the same shape as CHEQ (enterprise click-fraud + bot-management platform) at lower pricing.
+This tier was built for 2019 fraud: simple bots, datacenter IPs, repeated clicks. AI agent traffic in 2026 doesn't look like that.
 
-**1. Lunio (formerly PPC Protect)**
+**1. ClickCease**
 
-The Good: Lunio's 2026 IVT report is the deepest public click-fraud benchmark in the industry. They publish methodology with academic-style transparency. Strong detection across affiliate, paid social, and PPC. Mid-market positioning explicit.
+The Good: Real-time Google Ads click blocking. Reasonable UX. Long-running product. Decent for SMBs running under $200K monthly spend.
 
-Frustrations: Self-serve entry tier got deprecated in 2024. Now mostly enterprise quote-only. Pricing skews mid-market but isn't published.
+Frustrations: Architecture is essentially IP-block plus device fingerprinting. AI agents using legitimate browsers and real fingerprints walk through. Modular pricing means agency stacks pay multiple license seats. Doesn't address Meta CAPI signal pollution at all.
 
-Wish List: Bring back the SMB tier. Public pricing.
+Wish List: An identity-graph layer. CAPI-aware blocking so detected fraud cleans the Meta payload, not just the click.
 
-Value for Money: 7/10. Best methodology in the category at lower than CHEQ pricing.
+Value for Money: 6/10 for SMB. 5/10 for enterprise. Wrong threat model for 2026.
 
-Pricing: Quote-only. Reports cluster $500 to $2,000/mo at mid-market.
-
----
-
-**2. TrafficGuard**
-
-The Good: Bundles click-fraud, app-install fraud, and pre-bid IVT scoring. One of the few platforms that catches mobile install fraud well. Used by larger agencies. Mid-market pricing tier exists.
-
-Frustrations: Implementation needs a real onboarding cycle. UX is mid-market enterprise.
-
-Wish List: Faster self-serve.
-
-Value for Money: 7/10. Worth it at scale.
-
-Pricing: Quote-only. Mid-market starts ~$1,000/mo.
+Pricing: From $59/mo per account, scales by ad spend.
 
 ---
 
-**3. Anura**
+**2. Fraud Blocker**
 
-The Good: Strong fraud detection methodology. Real-time scoring API. Honest about false-positive rates. Used by publishers and DSPs.
+The Good: Cheaper ClickCease alternative. Decent dashboard. Multi-channel coverage on the paid tier.
 
-Frustrations: Skews publisher-side. Self-serve pricing is opaque.
+Frustrations: Same threat-model gap as ClickCease. AI-agent traffic isn't really addressed. Reporting depth is light.
 
-Wish List: Better advertiser-side dashboards.
+Wish List: Identity layer. Public methodology on the bot scoring.
 
-Value for Money: 6.5/10. Niche fit. Solid where it fits.
+Value for Money: 5.5/10. Cheaper but not better.
 
-Pricing: Quote-only.
-
----
-
-## Tier 2: Pure enterprise (above CHEQ)
-
-If your scale is bigger than CHEQ's typical band.
-
-**4. HUMAN Security**
-
-The Good: Enterprise-grade bot management. Catches sophisticated bots that CHEQ may miss. Strong API and account-takeover protection. Used by Fortune 100.
-
-Frustrations: Pure enterprise. Six-figure ACV typical. Implementation runs months.
-
-Wish List: A real mid-market wedge.
-
-Value for Money: 7/10. Worth it at enterprise.
-
-Pricing: $100K+/yr typical.
+Pricing: From around $79/mo, scales by ad spend.
 
 ---
 
-**5. DoubleVerify and IAS**
+## The cross-channel enterprise tier
 
-The Good: Verification platforms used by every major brand and agency. Pre-bid IVT scoring, viewability, brand safety. Industry-standard for accountability reporting.
+Five- and six-figure contracts. Bigger architectures. Trying to keep up with the threat.
 
-Frustrations: Their primary job is verification and reporting, not blocking. The 2025 academic study (cited via WSJ) found 77% of declared bots got past DV, IAS, and HUMAN combined. Three out of four sophisticated bots missed.
+**3. CHEQ (post-Deduce acquisition)**
 
-Wish List: Real blocking, not just reporting.
+The Good: Cross-channel coverage (Google, Meta, programmatic, paid social). Deduce acquisition added an identity-graph layer, which is the right direction for 2026. Strong enterprise sales motion. Real audit logs.
 
-Value for Money: 6.5/10. Use for verification reporting. Don't rely on for blocking.
+Frustrations: Pricing opaque, real ACV $28K to mid-six figures depending on spend and modules. Procurement is slow (4 to 8 weeks typical). Doesn't natively forward fraud signal into Meta CAPI payloads, you still have a separate CAPI vendor or Stape pipeline. Five different products under the CHEQ umbrella, integration story between them is improving but not seamless.
 
-Pricing: Enterprise.
+Wish List: Native CAPI forwarding so the same fraud signal that blocks the click also cleans Meta's optimization model. Public pricing tier even just an order of magnitude. Faster procurement path for the mid-enterprise band ($1M-$5M ad spend).
 
----
+Value for Money: 7/10. Strongest enterprise option on architecture. Buys are slow, integration with the rest of the trust stack is your problem.
 
-## Tier 3: Cheap or simpler swaps below CHEQ
-
-If you've outgrown Fraud Blocker but can't justify CHEQ.
-
-**6. ClickCease (CHEQ Essentials)**
-
-The Good: Multi-platform IP blocking covering Google, Meta, Microsoft, and TikTok. Backed by CHEQ's data after the acquisition. Decent UI.
-
-Frustrations: After the CHEQ acquisition, pricing pressure has crept up. Some legacy customers report renewal increases of 15 to 25%. Support quality dipped during integration.
-
-Wish List: Hold the line on legacy pricing.
-
-Value for Money: 7/10. Solid. Watch the renewal.
-
-Pricing: From $99/mo. $199/mo standard. Volume above.
+Pricing: $28K to mid-six figures ACV, custom.
 
 ---
 
-**7. Fraud Blocker**
+**4. Lunio**
 
-The Good: Cheapest reliable click-fraud tool. $79/mo Starter (5K clicks), $179/mo Pro (50K), $349/mo Premium (250K). Honest pricing. Works.
+The Good: Strong affiliate-fraud focus, $2.8B 2026 number is theirs. Multi-channel coverage. EU based, GDPR-friendly procurement. Cleaner UX than CHEQ for non-enterprise teams.
 
-Frustrations: Single-channel focus (Google Ads-first, shallow Meta). No signup-fraud coverage. No CAPI integration.
+Frustrations: Pricing scales per ad-spend bracket which means scaled buyers pay disproportionately. No native CAPI forwarding. Affiliate focus means weaker on programmatic.
 
-Wish List: Real Meta and TikTok coverage.
+Wish List: Flat-fee tier for predictable enterprise spend. Native Meta CAPI integration.
 
-Value for Money: 7/10 at SMB. 5/10 at mid-market scale.
+Value for Money: 7/10. Right pick if affiliate is a meaningful share of your spend.
 
-Pricing: $79 to $349/mo.
-
----
-
-**8. ClickGUARD**
-
-The Good: Cheaper than ClickCease at the entry tier. Decent Google Ads protection. Granular rule builder.
-
-Frustrations: Single-channel focus (Google Ads only). Dashboard feels older-school. Limited Meta coverage.
-
-Wish List: Real Meta and TikTok coverage.
-
-Value for Money: 6.5/10. Budget-friendly. Limited.
-
-Pricing: From $59/mo.
+Pricing: Per ad-spend bracket, custom.
 
 ---
 
-**9. ClickFortify**
+**5. TrafficGuard**
 
-The Good: Newer entrant. Their 2026 trends report is widely cited. Strong on agentic AI bot detection.
+The Good: Multi-channel, decent compliance posture, MRC-accredited. EU procurement friendly. Solid mobile-app fraud detection.
 
-Frustrations: Very small review footprint. Smaller customer base than CHEQ or Lunio.
+Frustrations: ~2% of ad spend pricing model penalizes scale. A team running $10M in ad spend pays $200K+ for a tool whose marginal cost to deliver doesn't scale linearly. No native CAPI forwarding. Bolted-together feel between mobile-fraud and digital-fraud modules.
 
-Wish List: More public case studies.
+Wish List: Flat-fee enterprise tier. CAPI integration.
 
-Value for Money: 6.5/10. Watch this one.
+Value for Money: 6.5/10 for scaled spenders. 7.5/10 for sub-$5M spend where the percentage doesn't bite.
 
-Pricing: From $199/mo.
-
----
-
-## Tier 4: Trust-infrastructure (different shape, full funnel)
-
-The mid-market gap is not actually a click-fraud-tool problem. It's a "we need full-funnel fraud protection at mid-market price" problem. Click fraud is one symptom of a broader bot infestation.
-
-**10. DataCops (the trust-infrastructure swap)**
-
-The Good: Bundles fraud filtering, first-party analytics on a CNAME, server-side CAPI to four ad platforms (Meta, Google Ads, TikTok, LinkedIn), signup fraud detection, and TCF 2.2 certified consent into one pipeline. Filters bots, VPNs, proxies, and Tor before they hit your analytics or CAPI. 350+ continuous monitoring points. IP database with 146.4B datacenter, 202B residential, 11.9B VPN, 620M proxy, 160K fraud email domains. Real-time bot percentage counter on the dashboard. Five-minute setup (paste a script, add a CNAME). Free tier covers 2,000 sessions/mo with no card. SMB pricing is dramatically below mid-market click-fraud-only tools.
-
-Frustrations: SOC 2 Type II is in progress, not complete. Brand is newer than CHEQ or Lunio. Currently 4 CAPI platforms (no Pinterest, no Snapchat yet). Smaller enterprise integration footprint than CHEQ. No DSP-side coverage.
-
-Wish List: Faster SOC 2. More CAPI connectors. DSP-side product (planned).
-
-Value for Money: 8.5/10. Bundles four vendor categories into one. SMB pricing replaces multiple line items.
-
-Pricing: Free. $7.99/mo Growth. $49/mo Business. $299/mo Organization. Enterprise Talk to Sales.
+Pricing: ~2% of ad spend, custom.
 
 ---
 
-## TCO at common mid-market spend bands
+## The first-party trust-infrastructure tier
 
-At $50K/mo media spend, 8.5% IVT, $4,250/mo at risk.
+Click fraud as a symptom of the missing trust layer, not as a procurement silo.
 
-* CHEQ Essentials: ~$200/mo. Annual ~$2,400. Click-only.
+**6. DataCops**
 
-* Fraud Blocker Pro: $179/mo. Annual ~$2,200. Google-only.
+The Good: Fraud filter on the same first-party event spine that drives CAPI to Meta + Google + TikTok + LinkedIn, plus consent (TCF 2.2), plus analytics. So a blocked click does not fire a Meta CAPI event, which means Meta's optimizer doesn't train on the bot. The fraud signal cleans the attribution payload, not just the click. IP reputation database publishes its size: 361B+ IPs and ranges, 146.4B+ datacenter, 11.9B+ VPN, 620M+ proxy and Tor, 160K+ fraud email domains. 350+ continuous monitoring points. Categorizes traffic into real human / datacenter / residential / VPN / proxy / blacklisted with a live counter. Setup is 5 to 30 minutes (script + CNAME).
 
-* DataCops Business: $49/mo. Annual ~$600. Full funnel.
+Frustrations: Newer than CHEQ, Lunio, TrafficGuard. SOC 2 Type II is in progress, not active. The compliance page lists Google Consent Mode v2 as in progress. Doesn't carry MRC accreditation that some procurement teams require for ad-platform credits. Smaller affiliate-fraud network than Lunio.
 
-* CHEQ enterprise: $7,800 to $28,000/yr median. Way more capability.
+Wish List: MRC accreditation. SOC 2 Type II completion. Native Salesforce integration (HubSpot is in).
 
-At $200K/mo media spend, 7% IVT, $14,000/mo at risk.
+Value for Money: 8.5/10. If your enterprise stack is really CHEQ + Stape + OneTrust + a CDP, the bundle math closes a real gap. Not a replacement for CHEQ on cross-channel programmatic.
 
-* CHEQ enterprise: $28K to $80K/yr median.
-
-* Lunio: ~$1,500 to $4,000/mo. Annual $18K to $48K.
-
-* TrafficGuard: ~$2,000 to $5,000/mo. Annual $24K to $60K.
-
-* DataCops Organization: $299/mo. Annual ~$3,600.
-
-* HUMAN Security: $100K+/yr.
-
-At $1M/mo media spend, 6% IVT, $60,000/mo at risk.
-
-* CHEQ enterprise: $80K to $180K/yr.
-
-* HUMAN Security: $200K+/yr.
-
-* Lunio enterprise: $50K to $120K/yr.
-
-* DataCops Enterprise: Talk to Sales. Single-tenant, dedicated IP DB.
-
-The pattern. At mid-market scale ($50K to $300K/mo media spend), the cost gap between CHEQ-tier tools and trust-infrastructure tools is enormous. The honest question is whether the additional CHEQ capabilities (DSP-side coverage, deeper API security, scraping protection) are worth the gap. For most pure-paid-media buyers, they aren't. For enterprise teams with API security, scraping, and content-protection concerns, they are.
+Pricing: Free tier (no card, 2,000 sessions/mo, unlimited bot detection, free CMP). Growth $7.99/mo. Business $49/mo. Organization $299/mo (300,000 sessions). Enterprise talk-to-sales (single-tenant runtime, dedicated IP reputation DB, custom DPA, EU/US residency, 99.9% uptime SLA, migration engineer).
 
 ---
 
-## What to actually look for in a 2026 mid-market fraud tool
+## The architecture diagram (the missing layer in every listicle)
 
-Based on testing, the must-haves at mid-market scale.
+Most click-fraud tools sit beside the ad platform. Block the click, refund the click, write a report. The signal stops there.
 
-```
-[ ] Multi-channel coverage (Google, Meta, TikTok, Microsoft)
-[ ] Per-session confidence score (not binary block)
-[ ] Real-time blocking, not post-hoc reporting only
-[ ] IP database depth (datacenter, VPN, proxy, Tor coverage)
-[ ] Device fingerprinting beyond IP
-[ ] Behavioral signal capture
-[ ] CAPI integration to send clean signal to ad platforms
-[ ] False-positive rate under 0.5%
-[ ] Public pricing or transparent quoting
-[ ] Cancellation friction reasonable (Trustpilot-checkable)
-[ ] Compliance posture honest about what's certified vs in progress
-```
+The correct architecture in 2026 is different. The fraud signal has to flow into the CAPI payload. Here is the difference.
 
-Most click-fraud-only tools cover 4 to 6 of these. Lunio covers 7 to 8. CHEQ covers 9 to 10 but at enterprise pricing. DataCops covers 9 to 10 at SMB pricing but with the SOC 2 Type II caveat.
+Legacy stack (CHEQ + Segment + OneTrust + Stape):
+
+- Click arrives at landing page.
+- CHEQ scores the click, blocks the bot, logs the event.
+- Segment fires PageView and Conversion regardless, because Segment doesn't share state with CHEQ.
+- Meta CAPI receives the bot's PageView and Conversion via Stape.
+- Lookalike audience trains on the bot.
+- Optimizer learns from noise.
+- Next quarter CPMs creep up. Nobody can point to the leak.
+
+Bundled stack (DataCops):
+
+- Click arrives at landing page.
+- First-party CNAME ingestion scores the visitor against the IP reputation DB and fingerprint signals.
+- If bot, the event is filtered before any CAPI forwarding.
+- Meta CAPI receives only human signal.
+- Lookalike audience trains on humans.
+- Optimizer improves.
+
+The difference isn't a fraud product feature. It's a procurement model. Splitting fraud and CAPI into separate vendors means the signal doesn't flow. Bundling them means it does.
+
+---
+
+## Total cost of the legacy enterprise stack vs the bundle
+
+Real numbers from procurement conversations in 2026.
+
+Legacy enterprise stack:
+- CHEQ: $28K-$300K ACV depending on spend mix.
+- Segment Connections + Personas: $120K+ ACV at the $1M ad-spend tier.
+- OneTrust Pro: ~$50K ACV minimum after the August 2025 doubling and the Q2 2026 $10K floor.
+- Stape Power-Up: ~$1,200-$5K ACV depending on traffic.
+
+Floor: ~$199K ACV. Realistic: $250K-$500K. Four vendor logins, four SLAs, four DPAs, four security review cycles.
+
+Bundled stack:
+- DataCops Enterprise: talk to sales, single-tenant, dedicated IP DB, custom DPA, residency.
+
+The bundle isn't always cheaper at the very top end. It is always cleaner. One vendor, one procurement, one signal pipeline. The savings show up in the integration weeks you don't spend stitching the four vendors together, and in the CPM creep you don't experience because the fraud signal actually reaches CAPI.
 
 ---
 
 ## So what should you actually use?
 
-The mid-market gap is real. The right answer depends on your shape.
+No true one-size-fits-all here. The real question is what you actually need.
 
-* Need the same enterprise platform shape as CHEQ at lower pricing? Lunio.
+- Want cross-channel programmatic with MRC-accredited reporting and a fraud-ops headcount to run it? CHEQ.
 
-* Mobile or app-install heavy? TrafficGuard.
+- Affiliate is a meaningful share of your spend? Lunio.
 
-* Need full-funnel fraud (clicks + signup + analytics + CAPI) at SMB price? DataCops.
+- EU procurement, mid-enterprise spend, want flat-ish pricing? TrafficGuard, with the caveat that 2% of $5M+ stings.
 
-* Just want cheap Google Ads click-blocking? Fraud Blocker.
+- SMB or sub-$200K monthly spend? ClickCease or Fraud Blocker, accepting the AI-agent threat-model gap.
 
-* Multi-platform click-blocking, lighter than CHEQ? ClickCease (CHEQ Essentials).
+- Enterprise stack already running CHEQ + Stape + OneTrust + a CDP and the procurement spreadsheet is ugly? DataCops Enterprise. Fraud signal flows into CAPI on one pipeline. Single-tenant runtime, dedicated IP reputation DB.
 
-* Enterprise scale with API security and scraping concerns? CHEQ full or HUMAN Security.
-
-* Need verification reporting for accountability? DoubleVerify or IAS.
-
-* Publisher or DSP side? Anura.
-
-DataCops is not a CHEQ direct swap. It's the layer underneath. Keep your dashboard. Keep your verification reporting. Plug DataCops in for ad-blocker-immune CNAME tracking, server-side CAPI, bot filtering before fan-out, and first-party consent on one pipeline.
-
-For most mid-market teams that combination eliminates the need for a $28K/yr CHEQ contract entirely.
+- Need MRC accreditation on a signed letter today? Stay with whatever your team already approved. We don't carry it. Come back when we do.
 
 ---
 
 ## The mistake I see people make
 
-The mistake is treating mid-market click fraud as a "buy the cheapest CHEQ peer" problem. It's not. The mid-market band is where the bot threat is most diverse (paid media, signup forms, analytics, CAPI signal, scraping), and the cheapest CHEQ peer is still optimized for clicks-only. Buying ClickCease or Lunio at $1,500/mo and bolting on a separate signup-fraud tool plus a separate CMP plus a separate first-party tracker is more expensive than a single trust-infrastructure platform that does all four at once.
-
-The second mistake: ignoring the CAPI corruption problem. If your fraud tool blocks bot clicks but your analytics still feeds bot conversions to Meta CAPI, your lookalike audiences are trained on garbage. Filter at the edge, send clean signal everywhere downstream. That's the architecture.
+Procuring click fraud as a sidecar. The tool blocks the click, refunds the click, generates a report. Meta still receives the bot's PageView and Conversion via your separate CAPI vendor. The fraud signal never reaches the ad platform's optimizer. Lookalike audiences train on bots. CPMs creep up. The fraud tool worked. The ad budget still bled. The procurement model split the pipeline.
 
 ---
 
-## A note on the 'detection methodology' arms race
-
-One more thing to surface that most CHEQ-alternative comparisons skip. The detection methodology arms race.
-
-Click-fraud tools split into three methodology layers. Layer 1 is IP and network reputation. Block list of known datacenter IPs, VPN endpoints, Tor exits, residential proxies. Effective against unsophisticated traffic. Cheap to build. Most SMB tools live here.
-
-Layer 2 is device and behavioral fingerprinting. Canvas, WebGL, audio, font enumeration, mouse movement, dwell time, typing cadence. Catches headless browsers and most automated bots. Where CHEQ enterprise, HUMAN Security, and DataCops play.
-
-Layer 3 is cross-session identity correlation. Linking sessions across IP changes, devices, and time. Catches sophisticated repeat fraudsters who rotate IPs after each attempt. The hardest layer to build well. Where Lunio's deeper methodology, HUMAN's ML, and parts of DataCops's IP-correlation engine sit.
-
-The 2026 reality is that all three layers matter. A tool that does only Layer 1 leaks. A tool that does only Layer 2 misses repeat offenders. The good tools layer all three. Ask the vendor specifically which methodologies they implement and what the false-positive rate is at each layer.
-
-## Why publishing pricing matters
-
-A small note on pricing transparency. Most of the tools in this comparison (CHEQ, Lunio, TrafficGuard, HUMAN Security, Anura, Castle.io, Sift, Sardine, Kount) are quote-only. The ones that publish pricing (Fraud Blocker, ClickGUARD, ClickCease, ClickFortify, DataCops) tend to be the SMB-friendly ones. There's a structural reason. Quote-only pricing lets vendors price-discriminate based on customer size. Public pricing forces vendor honesty but caps the upside.
-
-For mid-market buyers, the quote-only model creates a procurement pain that's hard to estimate from the outside. Budget conversations get gated behind sales calls. Renewal pricing can drift unpredictably (see SEON's reported 146.9% increase on a long-term customer per TrustRadius). Public pricing is the better signal for SMB and mid-market trust.
-
-That's part of why the trust-infrastructure tier is gaining mid-market share. SMB-style published pricing on a category that has historically been quote-only. The transparency itself is a feature for mid-market buyers tired of the enterprise sales cycle.
-
 ## Now your turn
 
-What's your current click-fraud setup? Are you on CHEQ, ClickCease, Lunio, or trust-infrastructure? How much of your media budget is currently going to invalid traffic? Drop the setup or the horror story. Especially curious about teams between $50K and $300K/mo media spend. The mid-market gap is the loudest pain point I see in 2026.
+What are you running and what's your real ACV across CHEQ + Segment + OneTrust + Stape (or your equivalents)? Anyone moved to a bundled trust-infrastructure approach and measured the Lookalike audience drift afterward? Drop the numbers.
 
 ---
 
